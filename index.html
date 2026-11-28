@@ -4,125 +4,112 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shanti Niketan Children School</title>
+<title>SHANTI NIKETAN CHILDREN SCHOOL</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f5f8ff;color:#26344a;line-height:1.7}
-header{background:#123b70;color:white;text-align:center;padding:35px 15px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f4f8ff;color:#18304d;line-height:1.7}
+header{background:#102b65;color:white;text-align:center;padding:25px 12px}
+.logo{font-size:42px;color:#ffd166}
 header h1{font-size:30px}
-header p{font-size:16px;margin-top:8px}
-nav{background:#08294e;padding:14px;text-align:center;position:sticky;top:0}
-nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold}
-.hero{background:linear-gradient(120deg,#087eae,#123b70);color:white;text-align:center;padding:85px 15px}
-.hero h2{font-size:36px;margin-bottom:15px}
-.hero p{font-size:19px}
-.btn{display:inline-block;background:#ffb703;color:#14213d;padding:12px 25px;margin-top:22px;border-radius:7px;text-decoration:none;font-weight:bold}
-section{max-width:1100px;margin:35px auto;padding:30px 20px}
-section h2{text-align:center;color:#123b70;margin-bottom:20px;font-size:28px}
+header p{color:#e4edff}
+nav{background:#09234f;padding:15px;text-align:center;position:sticky;top:0;z-index:5}
+nav a{color:white;text-decoration:none;margin:8px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#102b65,#087fc4);color:white;text-align:center;padding:75px 15px}
+.hero h2{font-size:38px;color:#ffdc82}
+.hero p{font-size:19px;margin-top:12px}
+.btn{display:inline-block;background:#ffca55;color:#102b65;padding:12px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:20px}
+section{max-width:1150px;margin:auto;padding:55px 20px}
+h2.heading{text-align:center;color:#123b70;font-size:30px;margin-bottom:25px}
 .about{text-align:center;font-size:18px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:12px;text-align:center;box-shadow:0 3px 12px #00000012}
-.card h3{color:#087eae;margin-bottom:10px}
-.card .emoji{font-size:38px}
-.notice{background:#e6f5ff;text-align:center;padding:30px;border-radius:12px}
-.contact{text-align:center;background:#123b70;color:white;padding:35px 15px;border-radius:12px}
-.contact h2{color:white}
-footer{background:#08294e;color:white;text-align:center;padding:20px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;border-radius:14px;padding:25px;text-align:center;box-shadow:0 4px 15px #102b6515}
+.card .emoji{font-size:40px}
+.card h3{color:#0878b5;margin:10px}
+.card p{font-size:15px}
+.gallery-image{width:100%;height:auto;display:block;border-radius:15px;box-shadow:0 5px 20px #0002}
+.note{background:#e7f2ff;padding:22px;border-radius:12px;text-align:center}
+.admission{background:linear-gradient(120deg,#102b65,#087fc4);color:white;text-align:center;border-radius:15px;padding:40px 20px}
+.admission h2{font-size:34px;color:#ffdc82}
+.contact{text-align:center;background:#102b65;color:white;padding:40px 15px;border-radius:15px}
+.contact h2{color:#ffdc82}
+footer{background:#09234f;color:white;text-align:center;padding:25px}
 @media(max-width:600px){
-header h1{font-size:23px}
-.hero h2{font-size:27px}
-nav a{display:inline-block;margin:5px;font-size:14px}
+header h1{font-size:22px}
+.hero h2{font-size:28px}
+nav a{display:inline-block;font-size:13px;margin:5px}
+section{padding:35px 15px}
 }
 </style>
 </head>
 <body>
 
 <header>
+<div class="logo">☀ 📖</div>
 <h1>SHANTI NIKETAN CHILDREN SCHOOL</h1>
-<p>सिकटिया, पंचदेवरी, बिहार</p>
+<p>SIKATIYA, PANCHDEWARI, GOPALGANJ, BIHAR</p>
 <p>ज्ञान • अनुशासन • संस्कार • सफलता</p>
 </header>
 
 <nav>
 <a href="#home">होम</a>
-<a href="#about">हमारे बारे में</a>
-<a href="#facilities">सुविधाएँ</a>
-<a href="#activities">गतिविधियाँ</a>
+<a href="#about">परिचय</a>
+<a href="#education">शिक्षा</a>
+<a href="#gallery">गैलरी</a>
+<a href="#admission">प्रवेश</a>
 <a href="#contact">संपर्क</a>
 </nav>
 
 <div class="hero" id="home">
 <h2>आपका स्वागत है!</h2>
-<p>बच्चों के उज्ज्वल भविष्य की ओर हमारा एक कदम</p>
-<p>शिक्षा के साथ संस्कार और सर्वांगीण विकास</p>
-<a href="#contact" class="btn">प्रवेश जानकारी</a>
+<p>हर बच्चे में छिपी है एक नई संभावना।</p>
+<p>उत्तम शिक्षा, उज्ज्वल भविष्य</p>
+<a class="btn" href="#admission">ADMISSION OPEN 2027-28</a>
 </div>
 
 <section id="about">
-<h2>हमारे विद्यालय के बारे में</h2>
+<h2 class="heading">हमारे विद्यालय का परिचय</h2>
 <div class="about">
-<p>SHANTI NIKETAN CHILDREN SCHOOL में हमारा उद्देश्य बच्चों को गुणवत्तापूर्ण शिक्षा, अच्छे संस्कार और आत्मविश्वास प्रदान करना है।</p>
-<p>हम बच्चों के बौद्धिक, शारीरिक और नैतिक विकास पर विशेष ध्यान देते हैं।</p>
+<p>SHANTI NIKETAN CHILDREN SCHOOL में बच्चों को गुणवत्तापूर्ण शिक्षा, अच्छे संस्कार और आत्मविश्वास देने का हमारा संकल्प है।</p>
+<p>हम बच्चों के शैक्षणिक, मानसिक, शारीरिक और रचनात्मक विकास को महत्व देते हैं।</p>
 </div>
 </section>
 
-<section id="facilities">
-<h2>हमारी शैक्षणिक सुविधाएँ</h2>
-<div class="cards">
-<div class="card">
-<div class="emoji">📚</div>
-<h3>गुणवत्तापूर्ण शिक्षा</h3>
-<p>बच्चों के ज्ञान और समझ को मजबूत बनाने पर ध्यान।</p>
-</div>
-<div class="card">
-<div class="emoji">💻</div>
-<h3>कंप्यूटर शिक्षा</h3>
-<p>आधुनिक तकनीक से परिचय और डिजिटल शिक्षा।</p>
-</div>
-<div class="card">
-<div class="emoji">🔬</div>
-<h3>विज्ञान शिक्षा</h3>
-<p>प्रयोग और गतिविधियों के माध्यम से सीखना।</p>
-</div>
-<div class="card">
-<div class="emoji">📖</div>
-<h3>पुस्तकालय</h3>
-<p>पढ़ने की आदत और ज्ञान बढ़ाने के अवसर।</p>
-</div>
+<section id="education">
+<h2 class="heading">हमारी विशेषताएँ</h2>
+<div class="features">
+<div class="card"><div class="emoji">📚</div><h3>गुणवत्तापूर्ण शिक्षा</h3><p>पढ़ाई और लेखन का नियमित अभ्यास।</p></div>
+<div class="card"><div class="emoji">👩‍🏫</div><h3>शिक्षक मार्गदर्शन</h3><p>बच्चों को समझने और आगे बढ़ने में सहयोग।</p></div>
+<div class="card"><div class="emoji">💻</div><h3>कंप्यूटर शिक्षा</h3><p>आधुनिक तकनीक और डिजिटल ज्ञान।</p></div>
+<div class="card"><div class="emoji">🔬</div><h3>विज्ञान प्रयोग</h3><p>प्रयोगों से सीखने की प्रेरणा।</p></div>
+<div class="card"><div class="emoji">📖</div><h3>पुस्तकालय</h3><p>पढ़ने और ज्ञान बढ़ाने की आदत।</p></div>
+<div class="card"><div class="emoji">🎨</div><h3>कला एवं रचनात्मकता</h3><p>चित्रकला और हस्तकला गतिविधियाँ।</p></div>
+<div class="card"><div class="emoji">⚽</div><h3>खेलकूद</h3><p>फुटबॉल और शारीरिक विकास।</p></div>
+<div class="card"><div class="emoji">🧘</div><h3>योग एवं व्यायाम</h3><p>स्वस्थ शरीर और स्वस्थ मन।</p></div>
+<div class="card"><div class="emoji">🇮🇳</div><h3>संस्कार एवं संस्कृति</h3><p>प्रार्थना, सांस्कृतिक कार्यक्रम और देशभक्ति।</p></div>
 </div>
 </section>
 
-<section id="activities">
-<h2>विद्यालय की गतिविधियाँ</h2>
-<div class="cards">
-<div class="card">
-<div class="emoji">⚽</div>
-<h3>खेलकूद</h3>
-<p>शारीरिक विकास और टीम भावना।</p>
-</div>
-<div class="card">
-<div class="emoji">🧘</div>
-<h3>योग एवं व्यायाम</h3>
-<p>स्वस्थ शरीर और स्वस्थ मन।</p>
-</div>
-<div class="card">
-<div class="emoji">🎨</div>
-<h3>कला एवं संस्कृति</h3>
-<p>रचनात्मकता और प्रतिभा को बढ़ावा।</p>
-</div>
-<div class="card">
-<div class="emoji">🙏</div>
-<h3>प्रार्थना एवं संस्कार</h3>
-<p>अनुशासन और नैतिक मूल्यों की शिक्षा।</p>
-</div>
-</div>
+<section id="gallery">
+<h2 class="heading">हमारे विद्यालय की 12 झलकियाँ</h2>
+<p style="text-align:center;margin-bottom:20px">विद्यालय, विद्यार्थी, यूनिफॉर्म और शैक्षणिक गतिविधियाँ</p>
+<img class="gallery-image" src="school-gallery.png" alt="Shanti Niketan Children School - 12 school activities">
 </section>
 
 <section>
-<div class="notice">
-<h2>प्रवेश प्रारंभ</h2>
-<p>अपने बच्चों के उज्ज्वल भविष्य के लिए हमारे विद्यालय से जुड़ें।</p>
-<a href="#contact" class="btn">अधिक जानकारी</a>
+<div class="note">
+<h2>हमारा संकल्प</h2>
+<p>सदा सत्य बोलो, सही रास्ते पर चलो, सबका भला करो।</p>
+<p><b>अनुशासन ही सफलता की कुंजी है।</b></p>
+</div>
+</section>
+
+<section id="admission">
+<div class="admission">
+<h2>ADMISSION OPEN 2027-28</h2>
+<p>आपके बच्चे का उज्ज्वल भविष्य, हमारा संकल्प।</p>
+<p>प्रवेश संबंधी जानकारी के लिए विद्यालय में संपर्क करें।</p>
+<a class="btn" href="#contact">प्रवेश जानकारी</a>
 </div>
 </section>
 
@@ -130,8 +117,9 @@ nav a{display:inline-block;margin:5px;font-size:14px}
 <div class="contact">
 <h2>हमसे संपर्क करें</h2>
 <h3>SHANTI NIKETAN CHILDREN SCHOOL</h3>
-<p>सिकटिया, पंचदेवरी, बिहार</p>
-<p>प्रवेश एवं अन्य जानकारी के लिए विद्यालय में संपर्क करें।</p>
+<p>सिकटिया, पंचदेवरी, गोपालगंज, बिहार</p>
+<p>शिक्षा • संस्कार • सफलता</p>
+<p>मोबाइल नंबर जल्द जोड़ा जाएगा।</p>
 </div>
 </section>
 
