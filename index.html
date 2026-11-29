@@ -5,101 +5,192 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SHANTI NIKETAN CHILDREN SCHOOL</title>
+<meta name="description" content="SHANTI NIKETAN CHILDREN SCHOOL, Sikatiya, Panchdewari, Gopalganj, Bihar. शिक्षा, संस्कार और उज्ज्वल भविष्य।">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f8ff;color:#222}
-header{background:linear-gradient(120deg,#073b8c,#087fc5);color:white;text-align:center;padding:30px 15px}
-header h1{margin:0;font-size:30px}
-header p{font-size:17px}
-nav{background:#ffbd21;text-align:center;padding:13px;position:sticky;top:0}
-nav a{color:#172554;text-decoration:none;font-weight:bold;margin:8px}
-.hero{text-align:center;padding:55px 15px;background:#e1f1ff}
-.hero h2{color:#06458a;font-size:30px}
-.btn{display:inline-block;background:#e63946;color:white;padding:13px 24px;border-radius:7px;text-decoration:none;font-weight:bold}
-section{padding:35px 15px;text-align:center}
-section h2{color:#06458a}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1100px;margin:auto}
-.photos img{width:100%;height:190px;object-fit:cover;border-radius:10px;box-shadow:0 3px 10px #bbb}
-.video{width:100%;max-width:750px;border-radius:10px}
-footer{background:#073b8c;color:white;text-align:center;padding:25px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Devanagari",Arial,sans-serif;color:#17233b;background:#fff;line-height:1.7}
+:root{--navy:#071d42;--blue:#123c78;--gold:#e6b84c;--light:#f3f6fb}
+header{background:var(--navy);color:white;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:54px;height:54px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:17px}
+.brand h2{font-size:19px;line-height:1.3}
+.brand small{color:#f2cf7b;letter-spacing:2px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover{color:var(--gold)}
+.hero{min-height:570px;background:linear-gradient(90deg,rgba(4,20,48,.92),rgba(4,20,48,.55)),url('01_Vidyalaya_Parichay.jpg') center/cover;display:flex;align-items:center;padding:70px 8%;color:white}
+.hero-content{max-width:700px}
+.tag{color:var(--gold);font-weight:bold;letter-spacing:3px}
+.hero h1{font-size:clamp(34px,6vw, sixty);font-size:clamp(34px,6vw,60px);line-height:1.2;margin:15px 0}
+.hero p{font-size:18px;color:#e5eaf4;max-width:620px}
+.btn{display:inline-block;background:var(--gold);color:#10264b;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:800;margin:22px 10px 0 0;transition:.25s}
+.btn:hover{transform:translateY(-3px);background:#ffd978}
+.btn-outline{border:1px solid white;color:white;background:transparent}
+section{padding:75px 7%}
+.section-title{text-align:center;margin-bottom:38px}
+.section-title span{color:#b48727;font-weight:bold;letter-spacing:2px}
+.section-title h2{font-size:32px;color:var(--navy);margin:7px 0}
+.section-title p{color:#68758a}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-img{width:100%;height:350px;object-fit:cover;border-radius:18px;box-shadow:0 15px 35px #071d4220}
+.about-text h3{font-size:27px;color:var(--navy);margin-bottom:14px}
+.about-text p{color:#5c6678;margin-bottom:12px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{padding:25px;background:white;border-radius:15px;box-shadow:0 8px 28px #071d4210;border-bottom:3px solid var(--gold);text-align:center}
+.feature .symbol{font-size:35px}
+.feature h3{color:var(--navy);margin:8px}
+.feature p{color:#69758a;font-size:14px}
+.gallery{background:var(--light)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 7px 20px #071d4212}
+.gallery-card img{width:100%;height:220px;object-fit:cover;display:block}
+.gallery-card h3{padding:12px 14px;color:var(--navy);font-size:16px}
+.admission{background:linear-gradient(120deg,var(--navy),var(--blue));color:white;text-align:center}
+.admission h2{font-size:34px;color:var(--gold);margin-bottom:12px}
+.admission p{max-width:700px;margin:auto;color:#e2e9f4}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{padding:25px;background:var(--light);border-radius:15px}
+.contact-card h3{color:var(--navy);margin-bottom:10px}
+.contact-card p{margin:8px 0;color:#56647a}
+footer{background:#04132d;color:#dce5f4;text-align:center;padding:28px 15px}
+footer strong{color:var(--gold)}
+@media(max-width:750px){
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center;gap:12px}
+ .hero{min-height:500px;padding:55px 7%}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .features{grid-template-columns:1fr 1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+ .features,.gallery-grid{grid-template-columns:1fr}
+ .gallery-card img{height:230px}
+ section{padding:55px 6%}
+ .brand h2{font-size:16px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>SHANTI NIKETAN CHILDREN SCHOOL</h1>
-<p>सिकटिया, पंचदेवरी, गोपालगंज, बिहार</p>
-<h3>ज्ञान • संस्कार • अनुशासन • सफलता</h3>
+ <div class="brand">
+  <div class="logo">SNCS</div>
+  <div>
+   <h2>SHANTI NIKETAN<br>CHILDREN SCHOOL</h2>
+   <small>LEARN • GROW • SHINE</small>
+  </div>
+ </div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">हमारा विद्यालय</a>
+  <a href="#facilities">सुविधाएँ</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#admission">Admission</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">हमारे बारे में</a>
-<a href="#gallery">Gallery</a>
-<a href="#video">Video</a>
-<a href="#contact">Contact</a>
-</nav>
-
 <div class="hero" id="home">
-<h2>आपके बच्चों के उज्ज्वल भविष्य की पहचान</h2>
-<p>शिक्षा के साथ संस्कार और सर्वांगीण विकास।</p>
-<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf_YEzLJa1tDWz1ux36GgdqM1Nux0-PAY86jFPVhUblN7KLFw/viewform" target="_blank">Online Admission 2027-28</a>
+ <div class="hero-content">
+  <div class="tag">A JOURNEY TOWARDS EXCELLENCE</div>
+  <h1>SHANTI NIKETAN<br>CHILDREN SCHOOL</h1>
+  <p>ज्ञान, संस्कार और अनुशासन के साथ बच्चों के उज्ज्वल भविष्य की ओर एक सुंदर कदम।</p>
+  <a class="btn" href="#about">विद्यालय के बारे में जानें</a>
+  <a class="btn btn-outline" href="#admission">Admission Enquiry</a>
+ </div>
 </div>
 
-<section id="about">
-<h2>हमारे विद्यालय के बारे में</h2>
-<p>शांति निकेतन चिल्ड्रेन स्कूल में बच्चों को गुणवत्तापूर्ण शिक्षा, अनुशासन, संस्कार और आधुनिक शिक्षा प्रदान करने का प्रयास किया जाता है।</p>
+<section class="about" id="about">
+ <div class="section-title">
+  <span>WELCOME TO OUR SCHOOL</span>
+  <h2>हमारा विद्यालय</h2>
+  <p>हर बच्चे में छिपी प्रतिभा को पहचानने और निखारने का प्रयास</p>
+ </div>
+ <div class="about-grid">
+  <img class="about-img" src="02_Prarthana_Sabha_Suvichar.jpg" alt="विद्यालय की गतिविधि">
+  <div class="about-text">
+   <h3>सीखने का सुंदर वातावरण</h3>
+   <p>SHANTI NIKETAN CHILDREN SCHOOL में हमारा उद्देश्य बच्चों को शिक्षा के साथ अच्छे संस्कार, आत्मविश्वास और अनुशासन की सीख देना है।</p>
+   <p>हम बच्चों के बौद्धिक, शारीरिक और रचनात्मक विकास को महत्व देते हैं।</p>
+   <p><strong>स्थान:</strong> Sikatiya, Panchdewari, Gopalganj, Bihar</p>
+  </div>
+ </div>
 </section>
 
-<section>
-<h2>हमारी विशेषताएँ</h2>
-<div class="photos">
-<div>📚 पुस्तकालय एवं पठन-पाठन</div>
-<div>💻 कंप्यूटर शिक्षा</div>
-<div>🔬 विज्ञान प्रयोग</div>
-<div>⚽ खेलकूद एवं योग</div>
-<div>🎨 कला एवं संस्कृति</div>
-<div>🙏 नैतिक शिक्षा एवं संस्कार</div>
-</div>
+<section id="facilities">
+ <div class="section-title">
+  <span>LEARNING & DEVELOPMENT</span>
+  <h2>शिक्षा और गतिविधियाँ</h2>
+  <p>बच्चों के सर्वांगीण विकास की दिशा में प्रयास</p>
+ </div>
+ <div class="features">
+  <div class="feature"><div class="symbol">📚</div><h3>पठन-पाठन</h3><p>पढ़ने और लिखने की अच्छी आदतें।</p></div>
+  <div class="feature"><div class="symbol">💻</div><h3>कंप्यूटर शिक्षा</h3><p>तकनीक से परिचित होने का अवसर।</p></div>
+  <div class="feature"><div class="symbol">🔬</div><h3>विज्ञान गतिविधियाँ</h3><p>जिज्ञासा और प्रयोग से सीखना।</p></div>
+  <div class="feature"><div class="symbol">⚽</div><h3>खेलकूद</h3><p>खेल के माध्यम से शारीरिक विकास।</p></div>
+  <div class="feature"><div class="symbol">🎨</div><h3>कला एवं संस्कृति</h3><p>रचनात्मकता और प्रतिभा को बढ़ावा।</p></div>
+  <div class="feature"><div class="symbol">🧘</div><h3>योग एवं व्यायाम</h3><p>स्वास्थ्य और अनुशासन का महत्व।</p></div>
+ </div>
 </section>
 
-<section id="gallery">
-<h2>विद्यालय की फोटो गैलरी</h2>
-<div class="photos">
-<img src="01_Vidyalaya_Parichay.jpg">
-<img src="02_Prarthana_Sabha_Suvichar.jpg" alt="प्रार्थना सभा">
-<img src="03_Shikshak_Margdarshan.jpg" alt="शिक्षक मार्गदर्शन">
-<img src="04_Pustak_Padhna_Lekhan.jpg" alt="पठन पाठन">
-<img src="05_Computer_Shiksha.jpg" alt="कंप्यूटर शिक्षा">
-<img src="06_Vigyan_Prayog.jpg" alt="विज्ञान प्रयोग">
-<img src="07_Pustakalaya.jpg" alt="पुस्तकालय">
-<img src="08_Chitrakala_Hastkala.jpg" alt="चित्रकला">
-<img src="09_Khelkood_Football.jpg" alt="खेलकूद">
-<img src="10_Yog_Vyayam.jpg" alt="योग व्यायाम">
-<img src="11_Sanskritik_Karyakram.jpg" alt="सांस्कृतिक कार्यक्रम">
-<img src="12_Admission_Deshbhakti.jpg" alt="देशभक्ति">
-</div>
+<section class="gallery" id="gallery">
+ <div class="section-title">
+  <span>OUR SCHOOL MOMENTS</span>
+  <h2>विद्यालय की झलकियाँ</h2>
+  <p>सीखने, खेलने और आगे बढ़ने के कुछ खूबसूरत पल</p>
+ </div>
+ <div class="gallery-grid">
+  <div class="gallery-card"><img src="01_Vidyalaya_Parichay.jpg" alt="विद्यालय परिचय"><h3>विद्यालय परिचय</h3></div>
+  <div class="gallery-card"><img src="02_Prarthana_Sabha_Suvichar.jpg" alt="प्रार्थना सभा"><h3>प्रार्थना सभा एवं सुविचार</h3></div>
+  <div class="gallery-card"><img src="03_Shikshak_Margdarshan.jpg" alt="शिक्षक मार्गदर्शन"><h3>शिक्षक मार्गदर्शन</h3></div>
+  <div class="gallery-card"><img src="04_Pustak_Padhna_Lekhan.jpg" alt="पठन पाठन"><h3>पुस्तक पढ़ना एवं लेखन</h3></div>
+  <div class="gallery-card"><img src="05_Computer_Shiksha.jpg" alt="कंप्यूटर शिक्षा"><h3>कंप्यूटर शिक्षा</h3></div>
+  <div class="gallery-card"><img src="06_Vigyan_Prayog.jpg" alt="विज्ञान प्रयोग"><h3>विज्ञान गतिविधियाँ</h3></div>
+  <div class="gallery-card"><img src="07_Pustakalaya.jpg" alt="पुस्तकालय"><h3>पुस्तकालय</h3></div>
+  <div class="gallery-card"><img src="08_Chitrakala_Hastkala.jpg" alt="चित्रकला"><h3>चित्रकला एवं हस्तकला</h3></div>
+  <div class="gallery-card"><img src="09_Khelkood_Football.jpg" alt="खेलकूद"><h3>खेलकूद</h3></div>
+  <div class="gallery-card"><img src="10_Yog_Vyayam.jpg" alt="योग"><h3>योग एवं व्यायाम</h3></div>
+  <div class="gallery-card"><img src="11_Sanskritik_Karyakram.jpg" alt="सांस्कृतिक कार्यक्रम"><h3>सांस्कृतिक कार्यक्रम</h3></div>
+  <div class="gallery-card"><img src="12_Admission_Deshbhakti.jpg" alt="देशभक्ति"><h3>देशभक्ति एवं आत्मविश्वास</h3></div>
+ </div>
 </section>
 
-<section id="video">
-<h2>हमारे विद्यालय का वीडियो</h2>
-<video class="video" controls>
-<source src="SHANTI%20NIKETAN.mp4" type="video/mp4">
-आपका ब्राउजर वीडियो नहीं चला सकता।
-</video>
+<section class="admission" id="admission">
+ <h2>अपने बच्चे के उज्ज्वल भविष्य की शुरुआत करें</h2>
+ <p>विद्यालय में प्रवेश संबंधी जानकारी और आवेदन के लिए हमसे संपर्क करें।</p>
+ <a class="btn" href="#contact">Admission Enquiry</a>
 </section>
 
 <section id="contact">
-<h2>प्रवेश प्रारंभ 2027-28</h2>
-<p>मोबाइल नंबर: 8227919953</p>
-<p>अपने बच्चों के सुनहरे भविष्य के लिए आज ही संपर्क करें।</p>
-<a class="btn" href="https://wa.me/918227919953" target="_blank">WhatsApp पर संपर्क करें</a>
+ <div class="section-title">
+  <span>GET IN TOUCH</span>
+  <h2>हमसे संपर्क करें</h2>
+  <p>हमसे जुड़ने के लिए आपका स्वागत है</p>
+ </div>
+ <div class="contact-grid">
+  <div class="contact-card">
+   <h3>🏫 विद्यालय का पता</h3>
+   <p><strong>SHANTI NIKETAN CHILDREN SCHOOL</strong></p>
+   <p>Sikatiya, Panchdewari</p>
+   <p>Gopalganj, Bihar, India</p>
+  </div>
+  <div class="contact-card">
+   <h3>📩 Admission एवं जानकारी</h3>
+   <p>प्रवेश, विद्यालय की गतिविधियों और अन्य जानकारी के लिए विद्यालय से संपर्क करें।</p>
+   <p>विद्यालय का सही संपर्क नंबर यहाँ जोड़ा जाएगा।</p>
+  </div>
+ </div>
 </section>
 
 <footer>
-<h3>SHANTI NIKETAN CHILDREN SCHOOL</h3>
-<p>सिकटिया, पंचदेवरी, गोपालगंज, बिहार</p>
-<p>© 2027 All Rights Reserved</p>
+ <strong>SHANTI NIKETAN CHILDREN SCHOOL</strong>
+ <p>Sikatiya, Panchdewari, Gopalganj, Bihar</p>
+ <p>ज्ञान • संस्कार • अनुशासन • उज्ज्वल भविष्य</p>
+ <p>© 2027 SHANTI NIKETAN CHILDREN SCHOOL. All Rights Reserved.</p>
 </footer>
 
 </body>
