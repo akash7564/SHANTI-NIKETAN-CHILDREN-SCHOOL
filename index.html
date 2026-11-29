@@ -3,194 +3,261 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHANTI NIKETAN CHILDREN SCHOOL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHANTI NIKETAN CHILDREN SCHOOL | Sikatiya</title>
 <meta name="description" content="SHANTI NIKETAN CHILDREN SCHOOL, Sikatiya, Panchdewari, Gopalganj, Bihar. शिक्षा, संस्कार और उज्ज्वल भविष्य।">
+<meta name="theme-color" content="#09234b">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:"Noto Sans Devanagari",Arial,sans-serif;color:#17233b;background:#fff;line-height:1.7}
-:root{--navy:#071d42;--blue:#123c78;--gold:#e6b84c;--light:#f3f6fb}
-header{background:var(--navy);color:white;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px}
-.logo{width:54px;height:54px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:17px}
-.brand h2{font-size:19px;line-height:1.3}
-.brand small{color:#f2cf7b;letter-spacing:2px}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px;font-weight:600}
-nav a:hover{color:var(--gold)}
-.hero{min-height:570px;background:linear-gradient(90deg,rgba(4,20,48,.92),rgba(4,20,48,.55)),url('01_Vidyalaya_Parichay.jpg') center/cover;display:flex;align-items:center;padding:70px 8%;color:white}
-.hero-content{max-width:700px}
-.tag{color:var(--gold);font-weight:bold;letter-spacing:3px}
-.hero h1{font-size:clamp(34px,6vw, sixty);font-size:clamp(34px,6vw,60px);line-height:1.2;margin:15px 0}
-.hero p{font-size:18px;color:#e5eaf4;max-width:620px}
-.btn{display:inline-block;background:var(--gold);color:#10264b;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:800;margin:22px 10px 0 0;transition:.25s}
-.btn:hover{transform:translateY(-3px);background:#ffd978}
-.btn-outline{border:1px solid white;color:white;background:transparent}
-section{padding:75px 7%}
-.section-title{text-align:center;margin-bottom:38px}
-.section-title span{color:#b48727;font-weight:bold;letter-spacing:2px}
-.section-title h2{font-size:32px;color:var(--navy);margin:7px 0}
-.section-title p{color:#68758a}
-.about{background:var(--light)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about-img{width:100%;height:350px;object-fit:cover;border-radius:18px;box-shadow:0 15px 35px #071d4220}
-.about-text h3{font-size:27px;color:var(--navy);margin-bottom:14px}
-.about-text p{color:#5c6678;margin-bottom:12px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.feature{padding:25px;background:white;border-radius:15px;box-shadow:0 8px 28px #071d4210;border-bottom:3px solid var(--gold);text-align:center}
-.feature .symbol{font-size:35px}
-.feature h3{color:var(--navy);margin:8px}
-.feature p{color:#69758a;font-size:14px}
-.gallery{background:var(--light)}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.gallery-card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 7px 20px #071d4212}
-.gallery-card img{width:100%;height:220px;object-fit:cover;display:block}
-.gallery-card h3{padding:12px 14px;color:var(--navy);font-size:16px}
-.admission{background:linear-gradient(120deg,var(--navy),var(--blue));color:white;text-align:center}
-.admission h2{font-size:34px;color:var(--gold);margin-bottom:12px}
-.admission p{max-width:700px;margin:auto;color:#e2e9f4}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.contact-card{padding:25px;background:var(--light);border-radius:15px}
-.contact-card h3{color:var(--navy);margin-bottom:10px}
-.contact-card p{margin:8px 0;color:#56647a}
-footer{background:#04132d;color:#dce5f4;text-align:center;padding:28px 15px}
-footer strong{color:var(--gold)}
-@media(max-width:750px){
- header{justify-content:center;text-align:center}
- nav{justify-content:center;gap:12px}
- .hero{min-height:500px;padding:55px 7%}
- .about-grid,.contact-grid{grid-template-columns:1fr}
- .features{grid-template-columns:1fr 1fr}
- .gallery-grid{grid-template-columns:1fr 1fr}
+:root{
+ --navy:#09234b;--blue:#17477e;--gold:#d6ad57;
+ --cream:#fffaf0;--light:#f3f6fb;--text:#25344a;
 }
-@media(max-width:480px){
- .features,.gallery-grid{grid-template-columns:1fr}
- .gallery-card img{height:230px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Devanagari",Arial,sans-serif;color:var(--text);line-height:1.75}
+a{text-decoration:none}
+.topbar{background:#061831;color:#f5dfad;text-align:center;padding:7px 12px;font-size:12px;letter-spacing:1px}
+header{background:var(--navy);color:white;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:20;box-shadow:0 5px 20px #071b3b30}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:63px;height:63px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);background:white}
+.brand h1{font-size:19px;line-height:1.3;letter-spacing:.5px}
+.brand small{color:#e9c879;letter-spacing:2px;font-size:10px}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{color:white;font-size:13px;font-weight:bold}
+nav a:hover{color:var(--gold)}
+nav .navbtn{background:var(--gold);color:#10284b;padding:9px 16px;border-radius:25px}
+.hero{min-height:570px;display:flex;align-items:center;padding:75px 8%;color:white;background:linear-gradient(90deg,#061831ed,#09234b91),url('01_Vidyalaya_Parichay.jpg') center/cover}
+.hero-content{max-width:750px}
+.eyebrow{color:#f0ce83;letter-spacing:3px;font-size:13px;font-weight:bold}
+.hero h2{font-size:clamp(35px,6vw,65px);line-height:1.2;margin:17px 0}
+.hero p{font-size:18px;color:#f0f3f9;max-width:650px}
+.btn{display:inline-block;padding:12px 23px;border-radius:30px;background:var(--gold);color:#09234b;font-weight:bold;margin:20px 9px 0 0;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0003}
+.btn.white{background:white;color:var(--navy)}
+section{padding:75px 7%}
+.section-head{text-align:center;max-width:750px;margin:0 auto 38px}
+.section-head span{color:#a77c2c;font-size:12px;font-weight:bold;letter-spacing:3px}
+.section-head h2{font-size:32px;color:var(--navy);margin:8px 0}
+.section-head p{color:#68758a}
+.tagore{background:var(--cream);display:grid;grid-template-columns:180px 1fr;gap:35px;align-items:center;max-width:1100px;margin:-35px auto 0;position:relative;padding:28px;border-radius:18px;box-shadow:0 12px 35px #071b3b16}
+.tagore img{width:160px;height:190px;object-fit:cover;object-position:top;border-radius:12px;border:3px solid var(--gold)}
+.tagore h2{color:var(--navy);font-size:23px}
+.tagore blockquote{font-size:21px;color:#9a7026;font-weight:bold;margin:10px 0}
+.tagore p{font-size:13px;color:#69758a}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.about-grid img{width:100%;height:340px;object-fit:cover;border-radius:17px;box-shadow:0 12px 30px #071b3b20}
+.about-copy h3{font-size:27px;color:var(--navy);margin-bottom:12px}
+.about-copy p{margin:10px 0;color:#5c687b}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value{background:white;padding:23px;border-radius:15px;text-align:center;box-shadow:0 8px 25px #09234b10;border-bottom:3px solid var(--gold)}
+.value .emoji{font-size:34px}
+.value h3{color:var(--navy);margin:8px}
+.value p{font-size:13px;color:#66748a}
+.message{background:var(--navy);color:white;text-align:center}
+.message h2{color:var(--gold);font-size:30px;margin-bottom:15px}
+.message p{max-width:800px;margin:auto;color:#e4eaf3}
+.gallery{background:var(--light)}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.photo{background:white;border-radius:14px;overflow:hidden;box-shadow:0 7px 23px #09234b12;transition:.25s}
+.photo:hover{transform:translateY(-5px)}
+.photo img{width:100%;height:220px;object-fit:cover;display:block}
+.photo h3{padding:12px;color:var(--navy);font-size:15px}
+.video{max-width:850px;margin:auto;text-align:center}
+.video video{width:100%;border-radius:17px;box-shadow:0 10px 30px #0002}
+.admission{background:linear-gradient(120deg,#09234b,#17477e);color:white;text-align:center}
+.admission h2{font-size:34px;color:#f0ce83;margin-bottom:10px}
+.admission p{max-width:700px;margin:auto;color:#e6edf6}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-card{background:var(--light);padding:27px;border-radius:16px}
+.contact-card h3{color:var(--navy);margin-bottom:12px}
+.contact-card p{margin:8px 0}
+.contact-card a{color:#17477e;font-weight:bold}
+.contact-card .btn{color:#09234b}
+footer{background:#061831;color:#dce5f3;padding:40px 7% 20px;text-align:center}
+footer h2{color:#f0ce83;font-size:22px}
+footer .quote{color:#e8ca89;margin:12px auto;max-width:650px}
+footer small{display:block;margin-top:20px;color:#aebbd0}
+@media(max-width:800px){
+ header{flex-direction:column}
+ nav{justify-content:center;gap:12px}
+ .about-grid{grid-template-columns:1fr}
+ .values{grid-template-columns:repeat(2,1fr)}
+ .photos{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+ .brand h1{font-size:15px}
+ .brand img{width:55px;height:55px}
+ .hero{min-height:480px;padding:55px 7%}
+ .hero p{font-size:16px}
  section{padding:55px 6%}
- .brand h2{font-size:16px}
+ .tagore{grid-template-columns:1fr;text-align:center;margin:0 12px}
+ .tagore img{margin:auto}
+ .values,.photos,.contact-grid{grid-template-columns:1fr}
+ .photo img{height:235px}
+ .section-head h2{font-size:26px}
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">
+ज्ञान • संस्कार • अनुशासन • उज्ज्वल भविष्य
+</div>
+
 <header>
- <div class="brand">
-  <div class="logo">SNCS</div>
+ <a class="brand" href="#home">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rabindranath_Tagore.jpg" alt="गुरुदेव रवीन्द्रनाथ टैगोर">
   <div>
-   <h2>SHANTI NIKETAN<br>CHILDREN SCHOOL</h2>
+   <h1>SHANTI NIKETAN<br>CHILDREN SCHOOL</h1>
    <small>LEARN • GROW • SHINE</small>
   </div>
- </div>
+ </a>
  <nav>
   <a href="#home">Home</a>
-  <a href="#about">हमारा विद्यालय</a>
-  <a href="#facilities">सुविधाएँ</a>
+  <a href="#about">About Us</a>
+  <a href="#values">Our Values</a>
   <a href="#gallery">Gallery</a>
-  <a href="#admission">Admission</a>
+  <a href="#video">Video</a>
   <a href="#contact">Contact</a>
+  <a class="navbtn" href="https://wa.me/918227919953">Admission Enquiry</a>
  </nav>
 </header>
 
+<main>
 <div class="hero" id="home">
  <div class="hero-content">
-  <div class="tag">A JOURNEY TOWARDS EXCELLENCE</div>
-  <h1>SHANTI NIKETAN<br>CHILDREN SCHOOL</h1>
-  <p>ज्ञान, संस्कार और अनुशासन के साथ बच्चों के उज्ज्वल भविष्य की ओर एक सुंदर कदम।</p>
-  <a class="btn" href="#about">विद्यालय के बारे में जानें</a>
-  <a class="btn btn-outline" href="#admission">Admission Enquiry</a>
+  <div class="eyebrow">WELCOME TO OUR SCHOOL</div>
+  <h2>एक उज्ज्वल भविष्य की ओर आपका स्वागत है</h2>
+  <p>शिक्षा केवल पुस्तकों तक सीमित नहीं, बल्कि अच्छे विचारों, संस्कारों, आत्मविश्वास और जीवन में आगे बढ़ने की प्रेरणा भी है।</p>
+  <a class="btn" href="#about">हमारे विद्यालय को जानें</a>
+  <a class="btn white" href="https://wa.me/918227919953">हमसे संपर्क करें</a>
+ </div>
+</div>
+
+<div class="tagore">
+ <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rabindranath_Tagore.jpg" alt="गुरुदेव रवीन्द्रनाथ टैगोर">
+ <div>
+  <h2>गुरुदेव रवीन्द्रनाथ टैगोर के विचारों से प्रेरणा</h2>
+  <blockquote>“जहाँ मन भयमुक्त हो और मस्तक गर्व से ऊँचा हो।”</blockquote>
+  <p>गीतांजलि की कविता 35 से प्रेरित हिंदी भावानुवाद।</p>
+  <p>हम बच्चों में स्वतंत्र सोच, ज्ञान की जिज्ञासा और आत्मविश्वास विकसित करने का संदेश अपनाते हैं।</p>
  </div>
 </div>
 
 <section class="about" id="about">
- <div class="section-title">
-  <span>WELCOME TO OUR SCHOOL</span>
-  <h2>हमारा विद्यालय</h2>
-  <p>हर बच्चे में छिपी प्रतिभा को पहचानने और निखारने का प्रयास</p>
+ <div class="section-head">
+  <span>ABOUT OUR SCHOOL</span>
+  <h2>हमारे विद्यालय के बारे में</h2>
+  <p>बच्चों के ज्ञान, संस्कार और सर्वांगीण विकास की दिशा में एक प्रयास</p>
  </div>
  <div class="about-grid">
-  <img class="about-img" src="02_Prarthana_Sabha_Suvichar.jpg" alt="विद्यालय की गतिविधि">
-  <div class="about-text">
-   <h3>सीखने का सुंदर वातावरण</h3>
-   <p>SHANTI NIKETAN CHILDREN SCHOOL में हमारा उद्देश्य बच्चों को शिक्षा के साथ अच्छे संस्कार, आत्मविश्वास और अनुशासन की सीख देना है।</p>
-   <p>हम बच्चों के बौद्धिक, शारीरिक और रचनात्मक विकास को महत्व देते हैं।</p>
-   <p><strong>स्थान:</strong> Sikatiya, Panchdewari, Gopalganj, Bihar</p>
+  <img src="01_Vidyalaya_Parichay.jpg" alt="विद्यालय परिचय">
+  <div class="about-copy">
+   <h3>SHANTI NIKETAN CHILDREN SCHOOL</h3>
+   <p>हमारा उद्देश्य बच्चों को शिक्षा के साथ अच्छे संस्कार, अनुशासन, आत्मविश्वास और रचनात्मक सोच की प्रेरणा देना है।</p>
+   <p>हम बच्चों की सीखने की क्षमता, जिज्ञासा और प्रतिभा को प्रोत्साहित करने का प्रयास करते हैं।</p>
+   <p><b>स्थान:</b> सिकटिया, पंचदेवरी, गोपालगंज, बिहार</p>
   </div>
  </div>
 </section>
 
-<section id="facilities">
- <div class="section-title">
-  <span>LEARNING & DEVELOPMENT</span>
-  <h2>शिक्षा और गतिविधियाँ</h2>
-  <p>बच्चों के सर्वांगीण विकास की दिशा में प्रयास</p>
+<section id="values">
+ <div class="section-head">
+  <span>OUR VALUES & LEARNING</span>
+  <h2>हमारी सोच और शिक्षा के मूल्य</h2>
+  <p>एक अच्छे विद्यार्थी और जिम्मेदार नागरिक बनने की प्रेरणा</p>
  </div>
- <div class="features">
-  <div class="feature"><div class="symbol">📚</div><h3>पठन-पाठन</h3><p>पढ़ने और लिखने की अच्छी आदतें।</p></div>
-  <div class="feature"><div class="symbol">💻</div><h3>कंप्यूटर शिक्षा</h3><p>तकनीक से परिचित होने का अवसर।</p></div>
-  <div class="feature"><div class="symbol">🔬</div><h3>विज्ञान गतिविधियाँ</h3><p>जिज्ञासा और प्रयोग से सीखना।</p></div>
-  <div class="feature"><div class="symbol">⚽</div><h3>खेलकूद</h3><p>खेल के माध्यम से शारीरिक विकास।</p></div>
-  <div class="feature"><div class="symbol">🎨</div><h3>कला एवं संस्कृति</h3><p>रचनात्मकता और प्रतिभा को बढ़ावा।</p></div>
-  <div class="feature"><div class="symbol">🧘</div><h3>योग एवं व्यायाम</h3><p>स्वास्थ्य और अनुशासन का महत्व।</p></div>
+ <div class="values">
+  <div class="value"><div class="emoji">📚</div><h3>ज्ञान</h3><p>पढ़ने, समझने और निरंतर सीखने की आदत।</p></div>
+  <div class="value"><div class="emoji">🙏</div><h3>संस्कार</h3><p>सम्मान, विनम्रता और अच्छे व्यवहार का महत्व।</p></div>
+  <div class="value"><div class="emoji">🎯</div><h3>अनुशासन</h3><p>समय, जिम्मेदारी और नियमित प्रयास।</p></div>
+  <div class="value"><div class="emoji">💡</div><h3>रचनात्मक सोच</h3><p>नए विचारों और जिज्ञासा को प्रोत्साहन।</p></div>
+  <div class="value"><div class="emoji">🤝</div><h3>सहयोग</h3><p>मिल-जुलकर सीखना और एक-दूसरे का सम्मान।</p></div>
+  <div class="value"><div class="emoji">🌱</div><h3>आत्मविश्वास</h3><p>अपनी प्रतिभा पहचानकर आगे बढ़ना।</p></div>
  </div>
+</section>
+
+<section class="message">
+ <h2>हमारा संकल्प</h2>
+ <p>हर बच्चा विशेष है। सही मार्गदर्शन, सीखने का अवसर और प्रोत्साहन पाकर वह अपनी क्षमता को पहचान सकता है। हमारा प्रयास बच्चों के उज्ज्वल भविष्य की दिशा में सकारात्मक वातावरण बनाना है।</p>
 </section>
 
 <section class="gallery" id="gallery">
- <div class="section-title">
-  <span>OUR SCHOOL MOMENTS</span>
-  <h2>विद्यालय की झलकियाँ</h2>
-  <p>सीखने, खेलने और आगे बढ़ने के कुछ खूबसूरत पल</p>
+ <div class="section-head">
+  <span>OUR SCHOOL GALLERY</span>
+  <h2>विद्यालय की खूबसूरत झलकियाँ</h2>
+  <p>सीखने, खेलने और प्रतिभा निखारने के कुछ पल</p>
  </div>
- <div class="gallery-grid">
-  <div class="gallery-card"><img src="01_Vidyalaya_Parichay.jpg" alt="विद्यालय परिचय"><h3>विद्यालय परिचय</h3></div>
-  <div class="gallery-card"><img src="02_Prarthana_Sabha_Suvichar.jpg" alt="प्रार्थना सभा"><h3>प्रार्थना सभा एवं सुविचार</h3></div>
-  <div class="gallery-card"><img src="03_Shikshak_Margdarshan.jpg" alt="शिक्षक मार्गदर्शन"><h3>शिक्षक मार्गदर्शन</h3></div>
-  <div class="gallery-card"><img src="04_Pustak_Padhna_Lekhan.jpg" alt="पठन पाठन"><h3>पुस्तक पढ़ना एवं लेखन</h3></div>
-  <div class="gallery-card"><img src="05_Computer_Shiksha.jpg" alt="कंप्यूटर शिक्षा"><h3>कंप्यूटर शिक्षा</h3></div>
-  <div class="gallery-card"><img src="06_Vigyan_Prayog.jpg" alt="विज्ञान प्रयोग"><h3>विज्ञान गतिविधियाँ</h3></div>
-  <div class="gallery-card"><img src="07_Pustakalaya.jpg" alt="पुस्तकालय"><h3>पुस्तकालय</h3></div>
-  <div class="gallery-card"><img src="08_Chitrakala_Hastkala.jpg" alt="चित्रकला"><h3>चित्रकला एवं हस्तकला</h3></div>
-  <div class="gallery-card"><img src="09_Khelkood_Football.jpg" alt="खेलकूद"><h3>खेलकूद</h3></div>
-  <div class="gallery-card"><img src="10_Yog_Vyayam.jpg" alt="योग"><h3>योग एवं व्यायाम</h3></div>
-  <div class="gallery-card"><img src="11_Sanskritik_Karyakram.jpg" alt="सांस्कृतिक कार्यक्रम"><h3>सांस्कृतिक कार्यक्रम</h3></div>
-  <div class="gallery-card"><img src="12_Admission_Deshbhakti.jpg" alt="देशभक्ति"><h3>देशभक्ति एवं आत्मविश्वास</h3></div>
+ <div class="photos">
+  <div class="photo"><img src="01_Vidyalaya_Parichay.jpg" alt="विद्यालय परिचय"><h3>विद्यालय परिचय</h3></div>
+  <div class="photo"><img src="02_Prarthana_Sabha_Suvichar.jpg" alt="प्रार्थना सभा"><h3>प्रार्थना सभा एवं सुविचार</h3></div>
+  <div class="photo"><img src="03_Shikshak_Margdarshan.jpg" alt="शिक्षक मार्गदर्शन"><h3>शिक्षक मार्गदर्शन</h3></div>
+  <div class="photo"><img src="04_Pustak_Padhna_Lekhan.jpg" alt="पठन पाठन"><h3>पठन-पाठन एवं लेखन</h3></div>
+  <div class="photo"><img src="05_Computer_Shiksha.jpg" alt="कंप्यूटर शिक्षा"><h3>कंप्यूटर शिक्षा</h3></div>
+  <div class="photo"><img src="06_Vigyan_Prayog.jpg" alt="विज्ञान गतिविधियाँ"><h3>विज्ञान गतिविधियाँ</h3></div>
+  <div class="photo"><img src="07_Pustakalaya.jpg" alt="पुस्तकालय"><h3>पुस्तकालय</h3></div>
+  <div class="photo"><img src="08_Chitrakala_Hastkala.jpg" alt="चित्रकला"><h3>चित्रकला एवं हस्तकला</h3></div>
+  <div class="photo"><img src="09_Khelkood_Football.jpg" alt="खेलकूद"><h3>खेलकूद एवं फुटबॉल</h3></div>
+  <div class="photo"><img src="10_Yog_Vyayam.jpg" alt="योग"><h3>योग एवं व्यायाम</h3></div>
+  <div class="photo"><img src="11_Sanskritik_Karyakram.jpg" alt="सांस्कृतिक कार्यक्रम"><h3>सांस्कृतिक कार्यक्रम</h3></div>
+  <div class="photo"><img src="12_Admission_Deshbhakti.jpg" alt="देशभक्ति"><h3>देशभक्ति एवं आत्मविश्वास</h3></div>
  </div>
 </section>
 
-<section class="admission" id="admission">
+<section id="video">
+ <div class="section-head">
+  <span>OUR SCHOOL VIDEO</span>
+  <h2>हमारे विद्यालय की वीडियो झलक</h2>
+  <p>विद्यालय की गतिविधियों को वीडियो में देखें</p>
+ </div>
+ <div class="video">
+  <video controls preload="metadata">
+   <source src="SHANTI%20NIKETAN.mp4" type="video/mp4">
+   आपका ब्राउज़र वीडियो नहीं चला सकता।
+  </video>
+ </div>
+</section>
+
+<section class="admission">
  <h2>अपने बच्चे के उज्ज्वल भविष्य की शुरुआत करें</h2>
- <p>विद्यालय में प्रवेश संबंधी जानकारी और आवेदन के लिए हमसे संपर्क करें।</p>
- <a class="btn" href="#contact">Admission Enquiry</a>
+ <p>विद्यालय में प्रवेश और अन्य जानकारी के लिए हमसे संपर्क करें।</p>
+ <a class="btn" href="https://wa.me/918227919953">Admission Enquiry</a>
 </section>
 
 <section id="contact">
- <div class="section-title">
-  <span>GET IN TOUCH</span>
+ <div class="section-head">
+  <span>CONTACT US</span>
   <h2>हमसे संपर्क करें</h2>
-  <p>हमसे जुड़ने के लिए आपका स्वागत है</p>
+  <p>आपका हमारे विद्यालय में स्वागत है</p>
  </div>
  <div class="contact-grid">
   <div class="contact-card">
    <h3>🏫 विद्यालय का पता</h3>
-   <p><strong>SHANTI NIKETAN CHILDREN SCHOOL</strong></p>
-   <p>Sikatiya, Panchdewari</p>
-   <p>Gopalganj, Bihar, India</p>
+   <p><b>SHANTI NIKETAN CHILDREN SCHOOL</b></p>
+   <p>सिकटिया, पंचदेवरी</p>
+   <p>गोपालगंज, बिहार, भारत</p>
+   <a href="https://www.google.com/maps/search/?api=1&query=Sikatiya+Panchdewari+Gopalganj+Bihar">Google Maps पर पता देखें</a>
   </div>
   <div class="contact-card">
-   <h3>📩 Admission एवं जानकारी</h3>
-   <p>प्रवेश, विद्यालय की गतिविधियों और अन्य जानकारी के लिए विद्यालय से संपर्क करें।</p>
-   <p>विद्यालय का सही संपर्क नंबर यहाँ जोड़ा जाएगा।</p>
+   <h3>📞 संपर्क जानकारी</h3>
+   <p><b>मोबाइल:</b> 8227919953</p>
+   <a href="tel:8227919953">फोन करें</a>
+   <br>
+   <a class="btn" href="https://wa.me/918227919953">WhatsApp पर संपर्क करें</a>
   </div>
  </div>
 </section>
+</main>
 
 <footer>
- <strong>SHANTI NIKETAN CHILDREN SCHOOL</strong>
- <p>Sikatiya, Panchdewari, Gopalganj, Bihar</p>
+ <h2>SHANTI NIKETAN CHILDREN SCHOOL</h2>
+ <p>सिकटिया, पंचदेवरी, गोपालगंज, बिहार, भारत</p>
+ <p class="quote">“जहाँ मन भयमुक्त हो और मस्तक गर्व से ऊँचा हो।”</p>
  <p>ज्ञान • संस्कार • अनुशासन • उज्ज्वल भविष्य</p>
- <p>© 2027 SHANTI NIKETAN CHILDREN SCHOOL. All Rights Reserved.</p>
+ <small>© 2027 SHANTI NIKETAN CHILDREN SCHOOL. All Rights Reserved.</small>
 </footer>
 
 </body>
