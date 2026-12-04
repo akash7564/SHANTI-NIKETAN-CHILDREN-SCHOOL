@@ -4,441 +4,593 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071d3b">
-<meta name="description" content="SHANTI NIKETAN CHILDREN SCHOOL, Sikatiya, Panchdewari, Gopalganj, Bihar. शिक्षा, संस्कार और उज्ज्वल भविष्य की ओर।">
-<title>SHANTI NIKETAN CHILDREN SCHOOL | Official Website</title>
+<meta name="theme-color" content="#102b50">
+<meta name="description" content="Shanti Niketan Children School, Sikatiya, Panchdewari, Gopalganj, Bihar">
+<title>SHANTI NIKETAN CHILDREN SCHOOL</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --navy:#071d3b;
-  --blue:#103d70;
-  --gold:#e6b84f;
-  --cream:#fffaf0;
-  --white:#ffffff;
-  --text:#25344a;
-  --muted:#64748b;
+:root{
+  --navy:#102b50;
+  --blue:#1d4778;
+  --gold:#d6ad52;
+  --light:#f5f7fb;
+  --white:#fff;
+  --text:#26364b;
+  --muted:#69788b;
+  --border:#e2e8f0;
+  --shadow:0 12px 35px rgba(16,43,80,.12);
 }
-* {margin:0;padding:0;box-sizing:border-box}
-html {scroll-behavior:smooth;scroll-padding-top:90px}
-body {
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
   font-family:'Hind',sans-serif;
   color:var(--text);
   background:#fff;
   line-height:1.7;
 }
-a {text-decoration:none;color:inherit}
-img {max-width:100%;display:block}
-.topbar {
-  background:#041329;color:#fff;
-  text-align:center;padding:7px 12px;
-  font-size:13px;letter-spacing:1px;
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.container{width:min(1160px,92%);margin:auto}
+.topbar{
+  background:var(--navy);
+  color:#fff;
+  padding:8px 0;
+  font-size:13px;
 }
-.header {
-  background:var(--navy);color:#fff;
+.topbar .container{
+  display:flex;justify-content:space-between;
+  gap:12px;flex-wrap:wrap;
+}
+.topbar span{color:#f1d58f}
+.header{
+  background:#fff;
   position:sticky;top:0;z-index:1000;
-  box-shadow:0 5px 20px #0002;
+  box-shadow:0 4px 18px rgba(0,0,0,.07);
 }
-.header-inner {
-  max-width:1250px;margin:auto;padding:13px 22px;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:18px;
+.header-inner{
+  min-height:82px;
+  display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
 }
-.brand {display:flex;align-items:center;gap:13px;min-width:0}
-.logo {
-  width:68px;height:68px;border-radius:50%;
-  border:3px solid var(--gold);padding:3px;
-  background:#fff;overflow:hidden;flex-shrink:0;
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.logo{
+  width:58px;height:58px;flex-shrink:0;
+  border-radius:50%;
+  display:grid;place-items:center;
+  color:var(--gold);
+  background:var(--navy);
+  border:3px solid var(--gold);
+  font-family:Georgia,serif;
+  font-size:22px;font-weight:bold;
 }
-.logo img {width:100%;height:100%;object-fit:cover;border-radius:50%}
-.brand-name {color:#fff;font-size:clamp(17px,2vw,25px);font-weight:800;line-height:1.2}
-.brand-sub {color:var(--gold);font-size:11px;letter-spacing:2px;margin-top:5px}
-.quote-mini {
-  max-width:265px;border-left:2px solid var(--gold);
-  padding-left:13px;color:#f8e8bd;font-size:12px;line-height:1.5;
+.brand-name{line-height:1.2}
+.brand-name strong{
+  display:block;color:var(--navy);
+  font-family:'Playfair Display',serif;
+  font-size:19px;letter-spacing:.2px;
 }
-.quote-mini strong {display:block;color:var(--gold);font-size:11px;margin-top:4px}
-.nav {display:flex;align-items:center;gap:19px}
-.nav a {font-size:14px;font-weight:600;color:#fff;transition:.2s}
-.nav a:hover {color:var(--gold)}
-.nav .nav-cta {
-  background:var(--gold);color:var(--navy);
-  padding:9px 17px;border-radius:30px;
+.brand-name small{color:var(--muted);font-size:12px}
+.nav{display:flex;align-items:center;gap:21px}
+.nav a{
+  font-size:14px;font-weight:600;
+  color:var(--navy);transition:.2s;
 }
-.menu-btn {
-  display:none;background:none;border:1px solid #ffffff55;
-  color:#fff;font-size:25px;padding:2px 10px;border-radius:7px;
+.nav a:hover{color:#b88b32}
+.nav .admin-link{
+  color:#fff;background:var(--navy);
+  padding:10px 17px;border-radius:5px;
 }
-.hero {
-  background:linear-gradient(135deg,#071d3b,#103d70);
-  color:white;padding:55px 22px;
+.menu-btn{
+  display:none;border:0;background:var(--navy);
+  color:#fff;border-radius:5px;
+  padding:8px 12px;font-size:22px;cursor:pointer;
 }
-.hero-inner {
-  max-width:1200px;margin:auto;
-  display:grid;grid-template-columns:1fr 1.05fr;
-  gap:40px;align-items:center;
+.hero{
+  min-height:570px;
+  display:flex;align-items:center;
+  color:#fff;
+  background:
+    linear-gradient(90deg,rgba(7,25,49,.91),rgba(7,25,49,.67),rgba(7,25,49,.18)),
+    url('01_Vidyalaya_Parichay.jpg') center/cover no-repeat;
+  position:relative;
 }
-.eyebrow {
-  color:var(--gold);font-size:13px;font-weight:700;
-  letter-spacing:3px;text-transform:uppercase;
+.hero-content{max-width:720px;padding:85px 0}
+.eyebrow{
+  color:#f2d48b;font-size:14px;
+  font-weight:600;letter-spacing:2px;
+  text-transform:uppercase;
 }
-.hero h1 {
+.hero h1{
+  font-family:'Playfair Display',serif;
   font-size:clamp(34px,5vw,59px);
-  line-height:1.2;margin:15px 0;color:#fff;
+  line-height:1.16;margin:17px 0;
 }
-.hero h1 span {color:var(--gold)}
-.hero p {font-size:18px;color:#e5edf8;max-width:570px;margin-bottom:25px}
-.hero-buttons {display:flex;flex-wrap:wrap;gap:12px}
-.btn {
-  display:inline-block;padding:12px 23px;border-radius:30px;
-  font-weight:700;transition:.25s;
+.hero h1 span{color:#f1cf79}
+.hero p{font-size:18px;max-width:610px;color:#f0f3f8}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}
+.btn{
+  display:inline-block;padding:12px 23px;
+  border-radius:5px;font-weight:600;
+  transition:.2s;border:1px solid transparent;
 }
-.btn-gold {background:var(--gold);color:var(--navy)}
-.btn-white {background:white;color:var(--navy)}
-.btn:hover {transform:translateY(-3px);box-shadow:0 8px 20px #0003}
-.hero-image {
-  background:#fff;border:5px solid #ffffff30;
-  border-radius:20px;padding:8px;box-shadow:0 20px 50px #0005;
+.btn-gold{background:var(--gold);color:#172b46}
+.btn-outline{border-color:#fff;color:#fff}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.section{padding:78px 0}
+.section-light{background:var(--light)}
+.section-heading{text-align:center;margin-bottom:42px}
+.section-heading .tag{
+  color:#b18a38;font-weight:700;
+  letter-spacing:2px;font-size:13px;
 }
-.hero-image img {
-  width:100%;height:390px;object-fit:contain;
-  background:#edf2f7;border-radius:13px;
+.section-heading h2{
+  color:var(--navy);font-size:clamp(27px,3vw,38px);
+  line-height:1.25;margin:8px 0 12px;
 }
-.image-caption {text-align:center;color:#fff;font-size:12px;padding-top:8px}
-.stats {
-  max-width:1100px;margin:-1px auto 0;
-  display:grid;grid-template-columns:repeat(4,1fr);
-  background:var(--gold);border-radius:0 0 18px 18px;
-  overflow:hidden;
+.section-heading p{color:var(--muted);max-width:650px;margin:auto}
+.gold-line{
+  width:65px;height:3px;background:var(--gold);
+  margin:15px auto 0;border-radius:10px;
 }
-.stat {text-align:center;padding:18px 8px;color:var(--navy)}
-.stat strong {display:block;font-size:20px}
-.stat span {font-size:13px}
-section {padding:75px 22px}
-.container {max-width:1150px;margin:auto}
-.section-heading {text-align:center;margin-bottom:38px}
-.section-heading small {color:#bd8b25;font-weight:700;letter-spacing:2px}
-.section-heading h2 {font-size:clamp(27px,4vw,38px);color:var(--navy);line-height:1.3;margin:7px 0}
-.section-heading p {color:var(--muted);max-width:680px;margin:auto}
-.about-grid {display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
-.about-text h3 {font-size:25px;color:var(--navy);margin-bottom:12px}
-.about-text p {margin:10px 0;color:#536276}
-.about-photo {
-  background:#f0f4f9;padding:10px;border-radius:18px;
-  box-shadow:0 12px 30px #071d3b15;
+.stats{
+  background:var(--navy);color:#fff;
+  padding:28px 0;
 }
-.about-photo img {width:100%;height:310px;object-fit:contain;border-radius:12px}
-.values {background:var(--cream)}
-.cards {
-  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+.stats-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:20px;text-align:center;
 }
-.card {
-  background:white;border-radius:15px;padding:25px 22px;
-  box-shadow:0 8px 25px #071d3b0d;
-  border:1px solid #eee;transition:.25s;
+.stat strong{display:block;color:#f0ce7c;font-size:28px}
+.stat span{font-size:14px;color:#e1e8f1}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:48px;
 }
-.card:hover {transform:translateY(-6px);box-shadow:0 15px 30px #071d3b18}
-.card-icon {font-size:33px;margin-bottom:10px}
-.card h3 {color:var(--navy);font-size:20px;margin-bottom:8px}
-.card p {color:var(--muted);font-size:15px}
-.gallery-grid {
-  display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
+.about-photo{
+  width:100%;height:390px;object-fit:cover;
+  border-radius:12px;box-shadow:var(--shadow);
 }
-.gallery-item {
-  background:#fff;border-radius:14px;overflow:hidden;
-  box-shadow:0 7px 22px #071d3b15;
+.about-text h3{font-size:27px;color:var(--navy);margin-bottom:14px}
+.about-text p{color:var(--muted);margin-bottom:14px}
+.check-list{list-style:none;margin-top:18px}
+.check-list li{padding:7px 0;color:var(--text)}
+.check-list li:before{content:"✓";color:#b58c36;font-weight:bold;margin-right:10px}
+.values-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
 }
-.gallery-item img {
-  width:100%;height:220px;object-fit:cover;
+.value-card{
+  background:#fff;padding:28px 23px;
+  border:1px solid var(--border);
+  border-radius:10px;text-align:center;
+  box-shadow:0 5px 18px rgba(16,43,80,.04);
+  transition:.25s;
+}
+.value-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.value-icon{
+  width:58px;height:58px;margin:0 auto 15px;
+  display:grid;place-items:center;
+  border-radius:50%;background:#f8f0df;
+  color:#9a742c;font-size:25px;
+}
+.value-card h3{color:var(--navy);font-size:19px;margin-bottom:8px}
+.value-card p{color:var(--muted);font-size:14px}
+.gallery-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+}
+.gallery-item{
+  position:relative;overflow:hidden;
+  border-radius:9px;background:#e8edf3;
+  box-shadow:0 5px 18px rgba(16,43,80,.09);
+}
+.gallery-item img{
+  width:100%;height:245px;object-fit:cover;
   transition:transform .4s;
 }
-.gallery-item:hover img {transform:scale(1.05)}
-.gallery-item h3 {padding:13px;text-align:center;color:var(--navy);font-size:16px}
-.video-section {background:var(--navy);color:white}
-.video-section .section-heading h2 {color:white}
-.video-section .section-heading p {color:#d5dfeb}
-.video-box {
-  max-width:850px;margin:auto;background:#000;
-  border:5px solid #ffffff20;border-radius:18px;overflow:hidden;
+.gallery-item:hover img{transform:scale(1.06)}
+.gallery-caption{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:28px 15px 13px;color:#fff;
+  font-weight:600;font-size:16px;
+  background:linear-gradient(transparent,rgba(0,0,0,.8));
 }
-.video-box video {width:100%;display:block;max-height:480px}
-.quote-section {
-  background:linear-gradient(120deg,#f8edcf,#fffaf0);
-  text-align:center;
+.video-box{
+  max-width:900px;margin:auto;
+  background:#fff;padding:12px;
+  border-radius:12px;box-shadow:var(--shadow);
 }
-.big-quote {max-width:850px;margin:auto}
-.big-quote .mark {font-family:Georgia;font-size:70px;color:#c4932d;line-height:1}
-.big-quote blockquote {font-size:clamp(22px,3.5vw,34px);font-weight:700;color:var(--navy);line-height:1.5}
-.big-quote p {margin-top:12px;color:#8b671e;font-weight:600}
-.contact-section {background:#f4f7fb}
-.contact-grid {display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.contact-card {
-  background:white;border-radius:16px;padding:28px;
-  box-shadow:0 8px 25px #071d3b0c;
+.video-box video{width:100%;display:block;border-radius:8px;background:#101820}
+.video-note{text-align:center;color:var(--muted);margin-top:15px}
+.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:28px;
 }
-.contact-card h3 {color:var(--navy);margin-bottom:14px}
-.contact-line {padding:11px 0;border-bottom:1px solid #edf0f4}
-.contact-line strong {color:var(--navy)}
-.enquiry {
-  background:var(--navy);color:white;border-radius:16px;
-  padding:30px;text-align:center;
+.contact-card{
+  padding:30px;background:#fff;
+  border:1px solid var(--border);
+  border-radius:10px;
 }
-.enquiry h3 {font-size:25px;color:var(--gold);margin-bottom:10px}
-.enquiry p {color:#dce6f3;margin-bottom:18px}
-.footer {background:#041329;color:#dce6f3;padding:35px 22px;text-align:center}
-.footer h3 {color:var(--gold);font-size:22px}
-.footer p {font-size:14px;margin:7px}
-.footer-links {display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin:17px 0}
-.footer-links a:hover {color:var(--gold)}
-.copyright {border-top:1px solid #ffffff20;padding-top:15px;margin-top:15px;font-size:12px}
-.whatsapp {
-  position:fixed;right:20px;bottom:20px;z-index:999;
-  background:#20b95a;color:white;border-radius:50px;
-  padding:12px 18px;font-weight:700;box-shadow:0 5px 18px #0003;
+.contact-card h3{color:var(--navy);font-size:22px;margin-bottom:16px}
+.contact-row{padding:12px 0;border-bottom:1px solid var(--border)}
+.contact-row:last-child{border:0}
+.contact-row strong{display:block;color:var(--navy)}
+.contact-row span{color:var(--muted)}
+.contact-action{
+  display:inline-block;margin-top:18px;
+  background:var(--navy);color:#fff;
+  padding:11px 18px;border-radius:5px;
 }
-@media(max-width:950px) {
-  .quote-mini {display:none}
-  .nav {gap:12px}
-  .nav a {font-size:13px}
+.management-card{
+  background:var(--navy);color:#fff;
+  border-radius:10px;padding:30px;
 }
-@media(max-width:760px) {
-  .header-inner {padding:10px 14px}
-  .logo {width:55px;height:55px}
-  .brand-name {font-size:17px}
-  .brand-sub {font-size:9px;letter-spacing:1px}
-  .menu-btn {display:block}
-  .nav {
-    display:none;position:absolute;top:100%;left:0;right:0;
-    background:var(--navy);padding:15px 20px 22px;
+.management-card h3{font-size:24px;color:#f0ce7c;margin-bottom:12px}
+.management-card p{color:#e2e9f2;margin-bottom:20px}
+.management-card .btn{background:var(--gold);color:var(--navy)}
+.quote{
+  background:linear-gradient(120deg,#102b50,#244e7e);
+  padding:55px 0;text-align:center;color:#fff;
+}
+.quote blockquote{
+  max-width:820px;margin:auto;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(22px,3vw,31px);
+}
+.quote p{color:#f0ce7c;margin-top:15px}
+.footer{background:#091d36;color:#dce5f0;padding:48px 0 18px}
+.footer-grid{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;
+  gap:35px;margin-bottom:35px;
+}
+.footer h3{color:#f0ce7c;margin-bottom:13px;font-size:18px}
+.footer p,.footer a{font-size:14px;color:#d0d9e5}
+.footer a{display:block;padding:4px 0}
+.footer a:hover{color:#f0ce7c}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.15);
+  text-align:center;padding-top:17px;
+  color:#aebccd;font-size:13px;
+}
+@media(max-width:900px){
+  .nav{gap:12px}
+  .nav a{font-size:13px}
+  .about-grid{gap:28px}
+}
+@media(max-width:760px){
+  .topbar .container{justify-content:center;text-align:center}
+  .header-inner{min-height:72px}
+  .brand-name strong{font-size:15px}
+  .brand-name small{font-size:11px}
+  .logo{width:48px;height:48px;font-size:18px}
+  .menu-btn{display:block}
+  .nav{
+    display:none;position:absolute;top:72px;left:0;right:0;
+    background:#fff;padding:15px 5%;
+    box-shadow:0 10px 18px rgba(0,0,0,.1);
     flex-direction:column;align-items:stretch;gap:0;
   }
-  .nav.open {display:flex}
-  .nav a {padding:11px 5px;border-bottom:1px solid #ffffff18}
-  .nav .nav-cta {text-align:center;margin-top:10px}
-  .hero {padding:38px 17px}
-  .hero-inner {grid-template-columns:1fr;gap:28px}
-  .hero h1 {font-size:37px}
-  .hero p {font-size:16px}
-  .hero-image img {height:260px}
-  .stats {grid-template-columns:repeat(2,1fr);margin:0 12px;border-radius:0 0 14px 14px}
-  .stat {padding:13px 5px}
-  section {padding:55px 17px}
-  .about-grid,.contact-grid {grid-template-columns:1fr}
-  .cards {grid-template-columns:1fr 1fr}
-  .gallery-grid {grid-template-columns:1fr 1fr;gap:11px}
-  .gallery-item img {height:155px}
-  .gallery-item h3 {font-size:14px;padding:9px}
+  .nav.open{display:flex}
+  .nav a{padding:11px 5px;border-bottom:1px solid var(--border);font-size:15px}
+  .nav .admin-link{text-align:center;margin-top:10px}
+  .hero{min-height:520px;background-position:center}
+  .hero-content{padding:70px 0}
+  .hero p{font-size:16px}
+  .section{padding:58px 0}
+  .stats-grid{grid-template-columns:1fr;gap:15px}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-photo{height:290px}
+  .values-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .gallery-item img{height:175px}
+  .gallery-caption{font-size:13px;padding:25px 9px 9px}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
 }
-@media(max-width:430px) {
-  .cards {grid-template-columns:1fr}
-  .hero h1 {font-size:32px}
-  .brand-name {font-size:15px}
-  .gallery-item img {height:135px}
-  .whatsapp {right:12px;bottom:12px;padding:10px 14px;font-size:13px}
+@media(max-width:420px){
+  .gallery-grid{grid-template-columns:1fr}
+  .gallery-item img{height:230px}
+  .hero h1{font-size:34px}
 }
 </style>
 </head>
 
 <body>
 
-<div class="topbar">✦ ज्ञान • संस्कार • अनुशासन • उज्ज्वल भविष्य ✦</div>
+<div class="topbar">
+  <div class="container">
+    <div>📍 Sikatiya, Panchdewari, Gopalganj, Bihar</div>
+    <div><span>ज्ञान • संस्कार • उज्ज्वल भविष्य</span></div>
+  </div>
+</div>
 
 <header class="header">
- <div class="header-inner">
-  <a class="brand" href="#home">
-   <div class="logo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rabindranath%20Tagore.jpg" alt="रवीन्द्रनाथ टैगोर">
-   </div>
-   <div>
-    <div class="brand-name">SHANTI NIKETAN<br>CHILDREN SCHOOL</div>
-    <div class="brand-sub">LEARN • GROW • SHINE</div>
-   </div>
-  </a>
+  <div class="container header-inner">
+    <a class="brand" href="#home">
+      <div class="logo">SN</div>
+      <div class="brand-name">
+        <strong>SHANTI NIKETAN</strong>
+        <small>CHILDREN SCHOOL</small>
+      </div>
+    </a>
 
-  <div class="quote-mini">
-   “जहाँ मन भय से मुक्त हो और मस्तक ऊँचा हो।”
-   <strong>— रवीन्द्रनाथ टैगोर (भावानुवाद)</strong>
+    <button class="menu-btn" id="menuBtn" aria-label="मेन्यू खोलें">☰</button>
+
+    <nav class="nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#video">Video</a>
+      <a href="#contact">Contact</a>
+      <a class="admin-link" href="https://script.google.com/macros/s/AKfycbw7fk1alrWTwZOc6-6Jx-2ZVYu4HhLVTivfL6qeojTCEI9_8kFPRG5rsWsg1zsv4zUK/exec" target="_blank" rel="noopener">Management Login ↗</a>
+    </nav>
   </div>
-
-  <button class="menu-btn" onclick="toggleMenu()" aria-label="मेन्यू खोलें">☰</button>
-  <nav class="nav" id="nav">
-   <a href="#home" onclick="closeMenu()">Home</a>
-   <a href="#about" onclick="closeMenu()">About Us</a>
-   <a href="#values" onclick="closeMenu()">Our Values</a>
-   <a href="#gallery" onclick="closeMenu()">Gallery</a>
-   <a href="#video" onclick="closeMenu()">Video</a>
-   <a href="#contact" onclick="closeMenu()">Contact</a>
-   <a class="nav-cta" href="#contact" onclick="closeMenu()">Admission Enquiry</a>
-  </nav>
- </div>
 </header>
 
 <main>
 <section class="hero" id="home">
- <div class="hero-inner">
-  <div>
-   <div class="eyebrow">WELCOME TO OUR SCHOOL</div>
-   <h1>एक उज्ज्वल भविष्य की <span>ओर आपका स्वागत है</span></h1>
-   <p>शिक्षा केवल पुस्तकों तक सीमित नहीं, बल्कि अच्छे विचारों, संस्कारों, आत्मविश्वास और जीवन में आगे बढ़ने की प्रेरणा भी है।</p>
-   <div class="hero-buttons">
-    <a class="btn btn-gold" href="#about">हमारे विद्यालय को जानें</a>
-    <a class="btn btn-white" href="#contact">हमसे संपर्क करें</a>
-   </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Welcome to our school</div>
+      <h1>SHANTI NIKETAN<br><span>CHILDREN SCHOOL</span></h1>
+      <p>शिक्षा के साथ संस्कार, आत्मविश्वास और रचनात्मकता का विकास। बच्चों के उज्ज्वल भविष्य की ओर एक सार्थक कदम।</p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-gold">हमारे विद्यालय के बारे में</a>
+        <a href="#gallery" class="btn btn-outline">विद्यालय की झलक देखें</a>
+      </div>
+    </div>
   </div>
-  <div class="hero-image">
-   <img src="01_Vidyalaya_Parichay.jpg" alt="शांति निकेतन चिल्ड्रेन स्कूल का परिचय" onerror="this.onerror=null;this.src='1_Vidyalaya_Parichay.jpg';">
-   <div class="image-caption">SHANTI NIKETAN CHILDREN SCHOOL</div>
-  </div>
- </div>
 </section>
 
-<div class="stats">
- <div class="stat"><strong>ज्ञान</strong><span>सीखने की प्रेरणा</span></div>
- <div class="stat"><strong>संस्कार</strong><span>अच्छे व्यवहार की सीख</span></div>
- <div class="stat"><strong>विकास</strong><span>नई प्रतिभाओं को अवसर</span></div>
- <div class="stat"><strong>विश्वास</strong><span>उज्ज्वल भविष्य की दिशा</span></div>
-</div>
-
-<section id="about">
- <div class="container">
-  <div class="section-heading">
-   <small>ABOUT OUR SCHOOL</small>
-   <h2>हमारा विद्यालय, हमारा गौरव</h2>
-   <p>एक ऐसा शैक्षणिक वातावरण जहाँ बच्चों को सीखने, सोचने और आगे बढ़ने की प्रेरणा मिले।</p>
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><strong>ज्ञान</strong><span>गुणवत्तापूर्ण शिक्षा का प्रयास</span></div>
+    <div class="stat"><strong>संस्कार</strong><span>अच्छे विचार और अच्छे व्यवहार</span></div>
+    <div class="stat"><strong>विकास</strong><span>सीखने और आगे बढ़ने के अवसर</span></div>
   </div>
-  <div class="about-grid">
-   <div class="about-text">
-    <h3>SHANTI NIKETAN CHILDREN SCHOOL</h3>
-    <p>हमारा उद्देश्य बच्चों में ज्ञान के साथ-साथ अच्छे संस्कार, अनुशासन, आत्मविश्वास और रचनात्मक सोच विकसित करने के लिए प्रेरित करना है।</p>
-    <p>हम मानते हैं कि प्रत्येक बच्चा विशेष है। उचित मार्गदर्शन, अभ्यास और प्रोत्साहन से हर बच्चा अपनी प्रतिभा को पहचान सकता है।</p>
-    <p><strong>हमारा संकल्प:</strong> सीखना, आगे बढ़ना और एक बेहतर समाज के निर्माण में योगदान देना।</p>
-    <a class="btn btn-gold" href="#values">हमारे उद्देश्य जानें</a>
-   </div>
-   <div class="about-photo">
-    <img src="01_Vidyalaya_Parichay.jpg" alt="विद्यालय भवन और परिसर" onerror="this.onerror=null;this.src='1_Vidyalaya_Parichay.jpg';">
-   </div>
-  </div>
- </div>
 </section>
 
-<section class="values" id="values">
- <div class="container">
-  <div class="section-heading">
-   <small>OUR VALUES & VISION</small>
-   <h2>हमारी शिक्षा के पाँच आधार</h2>
-   <p>बच्चों के सर्वांगीण विकास की दिशा में हमारे प्रमुख मूल्य।</p>
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <div class="tag">ABOUT OUR SCHOOL</div>
+      <h2>हमारे विद्यालय के बारे में</h2>
+      <p>बच्चों को सीखने, समझने और अपनी प्रतिभा निखारने के लिए प्रेरित करना हमारा उद्देश्य है।</p>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <img class="about-photo"
+           src="01_Vidyalaya_Parichay.jpg"
+           onerror="this.onerror=null;this.src='1_Vidyalaya_Parichay.jpg';"
+           alt="Shanti Niketan Children School">
+      <div class="about-text">
+        <h3>सीखने की मजबूत नींव, बेहतर भविष्य की ओर</h3>
+        <p>SHANTI NIKETAN CHILDREN SCHOOL में हमारा प्रयास है कि प्रत्येक बच्चा शिक्षा के साथ अनुशासन, आत्मविश्वास, अच्छे संस्कार और रचनात्मक सोच विकसित करे।</p>
+        <p>हम पढ़ाई के साथ खेलकूद, कला, विज्ञान, कंप्यूटर शिक्षा और सांस्कृतिक गतिविधियों को भी महत्व देते हैं।</p>
+        <ul class="check-list">
+          <li>शिक्षा और अच्छे संस्कार पर ध्यान</li>
+          <li>खेलकूद एवं रचनात्मक गतिविधियाँ</li>
+          <li>बच्चों में आत्मविश्वास का विकास</li>
+          <li>सीखने के लिए प्रेरणादायक वातावरण</li>
+        </ul>
+      </div>
+    </div>
   </div>
-  <div class="cards">
-   <div class="card"><div class="card-icon">📚</div><h3>गुणवत्तापूर्ण शिक्षा</h3><p>समझने, प्रश्न पूछने और नई चीजें सीखने की आदत विकसित करना।</p></div>
-   <div class="card"><div class="card-icon">🙏</div><h3>संस्कार एवं नैतिकता</h3><p>सम्मान, ईमानदारी, सहयोग और अच्छे व्यवहार का महत्व समझना।</p></div>
-   <div class="card"><div class="card-icon">💻</div><h3>आधुनिक ज्ञान</h3><p>कंप्यूटर और तकनीक के माध्यम से नई दुनिया से परिचित होना।</p></div>
-   <div class="card"><div class="card-icon">🔬</div><h3>रचनात्मक सोच</h3><p>प्रयोग, अवलोकन और गतिविधियों के माध्यम से सीखने का अवसर।</p></div>
-   <div class="card"><div class="card-icon">⚽</div><h3>खेल एवं स्वास्थ्य</h3><p>खेलकूद, योग और व्यायाम से सक्रिय जीवन की प्रेरणा।</p></div>
-   <div class="card"><div class="card-icon">🌟</div><h3>आत्मविश्वास</h3><p>अपनी प्रतिभा दिखाने, बोलने और नेतृत्व सीखने के अवसर।</p></div>
-  </div>
- </div>
 </section>
 
-<section id="gallery">
- <div class="container">
-  <div class="section-heading">
-   <small>OUR ACTIVITIES</small>
-   <h2>सीखने और आगे बढ़ने की झलकियाँ</h2>
-   <p>पढ़ाई के साथ-साथ विभिन्न गतिविधियों से बच्चों के कौशल और प्रतिभा को प्रोत्साहन।</p>
+<section class="section section-light" id="facilities">
+  <div class="container">
+    <div class="section-heading">
+      <div class="tag">OUR ACTIVITIES</div>
+      <h2>शिक्षा और गतिविधियाँ</h2>
+      <p>पढ़ाई के साथ बच्चों के सर्वांगीण विकास पर ध्यान।</p>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">📚</div>
+        <h3>पठन-पाठन</h3>
+        <p>पढ़ने, लिखने और विषयों को समझने की अच्छी आदत विकसित करना।</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">💻</div>
+        <h3>कंप्यूटर शिक्षा</h3>
+        <p>बच्चों को तकनीक और डिजिटल दुनिया से परिचित कराना।</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🔬</div>
+        <h3>विज्ञान गतिविधियाँ</h3>
+        <p>प्रयोग और जिज्ञासा के माध्यम से सीखने को प्रोत्साहित करना।</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">⚽</div>
+        <h3>खेलकूद</h3>
+        <p>शारीरिक स्वास्थ्य, टीम भावना और अनुशासन को बढ़ावा देना।</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🎨</div>
+        <h3>कला एवं रचनात्मकता</h3>
+        <p>चित्रकला, हस्तकला और नई प्रतिभाओं को निखारना।</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🧘</div>
+        <h3>योग एवं संस्कार</h3>
+        <p>अच्छे विचार, स्वस्थ जीवनशैली और आत्मविश्वास को बढ़ावा देना।</p>
+      </div>
+    </div>
   </div>
-  <div class="gallery-grid">
-   <div class="gallery-item"><img src="01_Vidyalaya_Parichay.jpg" alt="विद्यालय परिचय" loading="lazy"><h3>विद्यालय परिचय</h3></div>
-   <div class="gallery-item"><img src="02_Prarthana_Sabha_Suvichar.jpg" alt="प्रार्थना सभा" loading="lazy"><h3>प्रार्थना सभा एवं सुविचार</h3></div>
-   <div class="gallery-item"><img src="03_Shikshak_Margdarshan.jpg" alt="शिक्षक मार्गदर्शन" loading="lazy"><h3>शिक्षक मार्गदर्शन</h3></div>
-   <div class="gallery-item"><img src="04_Pustak_Padhna_Lekhan.jpg" alt="पठन और लेखन" loading="lazy"><h3>पुस्तक पठन एवं लेखन</h3></div>
-   <div class="gallery-item"><img src="05_Computer_Shiksha.jpg" alt="कंप्यूटर शिक्षा" loading="lazy"><h3>कंप्यूटर शिक्षा</h3></div>
-   <div class="gallery-item"><img src="06_Vigyan_Prayog.jpg" alt="विज्ञान प्रयोग" loading="lazy"><h3>विज्ञान एवं प्रयोग</h3></div>
-   <div class="gallery-item"><img src="07_Pustakalaya.jpg" alt="पुस्तकालय" loading="lazy"><h3>पुस्तकालय</h3></div>
-   <div class="gallery-item"><img src="08_Chitrakala_Hastkala.jpg" alt="कला और हस्तकला" loading="lazy"><h3>चित्रकला एवं हस्तकला</h3></div>
-   <div class="gallery-item"><img src="09_Khelkood_Football.jpg" alt="खेलकूद" loading="lazy"><h3>खेलकूद एवं फुटबॉल</h3></div>
-   <div class="gallery-item"><img src="10_Yog_Vyayam.jpg" alt="योग और व्यायाम" loading="lazy"><h3>योग एवं व्यायाम</h3></div>
-   <div class="gallery-item"><img src="11_Sanskritik_Karyakram.jpg" alt="सांस्कृतिक कार्यक्रम" loading="lazy"><h3>सांस्कृतिक कार्यक्रम</h3></div>
-   <div class="gallery-item"><img src="12_Admission_Deshbhakti.jpg" alt="राष्ट्रीय पर्व और देशभक्ति" loading="lazy"><h3>राष्ट्रीय पर्व एवं देशभक्ति</h3></div>
-  </div>
- </div>
 </section>
 
-<section class="quote-section">
- <div class="big-quote">
-  <div class="mark">“</div>
-  <blockquote>जहाँ मन भय से मुक्त हो और मस्तक ऊँचा हो, जहाँ ज्ञान स्वतंत्र हो।</blockquote>
-  <p>— रवीन्द्रनाथ टैगोर | भावानुवाद</p>
- </div>
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <div class="tag">SCHOOL GALLERY</div>
+      <h2>हमारे विद्यालय की झलकियाँ</h2>
+      <p>विद्यालय की गतिविधियों और बच्चों के सीखने के कुछ यादगार पल।</p>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="01_Vidyalaya_Parichay.jpg" onerror="this.onerror=null;this.src='1_Vidyalaya_Parichay.jpg';" alt="विद्यालय परिचय">
+        <div class="gallery-caption">विद्यालय परिचय</div>
+      </div>
+      <div class="gallery-item">
+        <img src="02_Prarthana_Sabha_Suvichar.jpg" alt="प्रार्थना सभा">
+        <div class="gallery-caption">प्रार्थना सभा एवं सुविचार</div>
+      </div>
+      <div class="gallery-item">
+        <img src="03_Shikshak_Margdarshan.jpg" alt="शिक्षक मार्गदर्शन">
+        <div class="gallery-caption">शिक्षक मार्गदर्शन</div>
+      </div>
+      <div class="gallery-item">
+        <img src="04_Pustak_Padhna_Lekhan.jpg" alt="पुस्तक पढ़ना और लेखन">
+        <div class="gallery-caption">पुस्तक पढ़ना एवं लेखन</div>
+      </div>
+      <div class="gallery-item">
+        <img src="05_Computer_Shiksha.jpg" alt="कंप्यूटर शिक्षा">
+        <div class="gallery-caption">कंप्यूटर शिक्षा</div>
+      </div>
+      <div class="gallery-item">
+        <img src="06_Vigyan_Prayog.jpg" alt="विज्ञान प्रयोग">
+        <div class="gallery-caption">विज्ञान प्रयोग</div>
+      </div>
+      <div class="gallery-item">
+        <img src="07_Pustakalaya.jpg" alt="पुस्तकालय">
+        <div class="gallery-caption">पुस्तकालय</div>
+      </div>
+      <div class="gallery-item">
+        <img src="08_Chitrakala_Hastkala.jpg" alt="चित्रकला और हस्तकला">
+        <div class="gallery-caption">चित्रकला एवं हस्तकला</div>
+      </div>
+      <div class="gallery-item">
+        <img src="09_Khelkood_Football.jpg" alt="खेलकूद">
+        <div class="gallery-caption">खेलकूद एवं फुटबॉल</div>
+      </div>
+      <div class="gallery-item">
+        <img src="10_Yog_Vyayam.jpg" alt="योग और व्यायाम">
+        <div class="gallery-caption">योग एवं व्यायाम</div>
+      </div>
+      <div class="gallery-item">
+        <img src="11_Sanskritik_Karyakram.jpg" alt="सांस्कृतिक कार्यक्रम">
+        <div class="gallery-caption">सांस्कृतिक कार्यक्रम</div>
+      </div>
+      <div class="gallery-item">
+        <img src="12_Admission_Deshbhakti.jpg" alt="देशभक्ति और विद्यालय गतिविधि">
+        <div class="gallery-caption">देशभक्ति एवं विशेष गतिविधियाँ</div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="video-section" id="video">
- <div class="container">
-  <div class="section-heading">
-   <small>OUR SCHOOL VIDEO</small>
-   <h2>देखिए हमारे विद्यालय की एक झलक</h2>
-   <p>विद्यालय की गतिविधियों और शैक्षणिक वातावरण से परिचित हों।</p>
+<section class="quote">
+  <div class="container">
+    <blockquote>“शिक्षा केवल जानकारी प्राप्त करना नहीं, बल्कि अच्छे विचारों और अच्छे व्यक्तित्व का निर्माण करना है।”</blockquote>
+    <p>SHANTI NIKETAN CHILDREN SCHOOL</p>
   </div>
-  <div class="video-box">
-   <video controls preload="metadata" poster="01_Vidyalaya_Parichay.jpg">
-    <source src="SHANTI%20NIKETAN.mp4" type="video/mp4">
-    आपका ब्राउज़र वीडियो चलाने में सक्षम नहीं है।
-   </video>
-  </div>
- </div>
 </section>
 
-<section class="contact-section" id="contact">
- <div class="container">
-  <div class="section-heading">
-   <small>CONTACT US</small>
-   <h2>हमसे जुड़ें</h2>
-   <p>विद्यालय से संबंधित जानकारी और प्रवेश पूछताछ के लिए संपर्क करें।</p>
+<section class="section section-light" id="video">
+  <div class="container">
+    <div class="section-heading">
+      <div class="tag">SCHOOL VIDEO</div>
+      <h2>हमारा विद्यालय वीडियो</h2>
+      <p>विद्यालय की गतिविधियों और वातावरण की एक झलक।</p>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="video-box">
+      <video controls preload="metadata" playsinline>
+        <source src="SHANTI%20NIKETAN.mp4" type="video/mp4">
+        आपका ब्राउज़र वीडियो चलाने में सक्षम नहीं है।
+      </video>
+    </div>
+    <p class="video-note">SHANTI NIKETAN CHILDREN SCHOOL</p>
   </div>
-  <div class="contact-grid">
-   <div class="contact-card">
-    <h3>🏫 विद्यालय का पता</h3>
-    <div class="contact-line"><strong>विद्यालय:</strong> SHANTI NIKETAN CHILDREN SCHOOL</div>
-    <div class="contact-line"><strong>स्थान:</strong> Sikatiya, Panchdewari</div>
-    <div class="contact-line"><strong>जिला:</strong> Gopalganj, Bihar</div>
-    <div class="contact-line"><strong>राज्य:</strong> Bihar, India</div>
-   </div>
-   <div class="enquiry">
-    <h3>आपका स्वागत है!</h3>
-    <p>विद्यालय के बारे में अधिक जानकारी प्राप्त करने के लिए हमसे संपर्क करें।</p>
-    <a class="btn btn-gold" href="mailto:?subject=School%20Enquiry">ईमेल द्वारा पूछताछ करें</a>
-    <p style="font-size:12px;margin-top:15px">प्रवेश संबंधी जानकारी के लिए विद्यालय से संपर्क करें।</p>
-   </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <div class="tag">CONTACT US</div>
+      <h2>संपर्क करें</h2>
+      <p>विद्यालय से संबंधित जानकारी के लिए संपर्क करें या विद्यालय आएँ।</p>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>विद्यालय का पता</h3>
+        <div class="contact-row">
+          <strong>विद्यालय का नाम</strong>
+          <span>SHANTI NIKETAN CHILDREN SCHOOL</span>
+        </div>
+        <div class="contact-row">
+          <strong>पता</strong>
+          <span>Sikatiya, Panchdewari, Gopalganj, Bihar, India</span>
+        </div>
+        <div class="contact-row">
+          <strong>वेबसाइट</strong>
+          <span>SHANTI NIKETAN CHILDREN SCHOOL</span>
+        </div>
+      </div>
+
+      <div class="management-card">
+        <h3>School Management</h3>
+        <p>विद्यालय के अधिकृत प्रबंधन पैनल को खोलने के लिए नीचे दिए गए बटन पर क्लिक करें।</p>
+        <a class="btn" href="https://script.google.com/macros/s/AKfycbw7fk1alrWTwZOc6-6Jx-2ZVYu4HhLVTivfL6qeojTCEI9_8kFPRG5rsWsg1zsv4zUK/exec" target="_blank" rel="noopener">Management Login ↗</a>
+      </div>
+    </div>
   </div>
- </div>
 </section>
 </main>
 
 <footer class="footer">
- <h3>SHANTI NIKETAN CHILDREN SCHOOL</h3>
- <p>ज्ञान • संस्कार • अनुशासन • उज्ज्वल भविष्य</p>
- <p>Sikatiya, Panchdewari, Gopalganj, Bihar</p>
- <div class="footer-links">
-  <a href="#home">Home</a>
-  <a href="#about">About Us</a>
-  <a href="#gallery">Gallery</a>
-  <a href="#video">Video</a>
-  <a href="#contact">Contact</a>
- </div>
- <div class="copyright">
-  © <span id="year"></span> SHANTI NIKETAN CHILDREN SCHOOL. All Rights Reserved.
- </div>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>SHANTI NIKETAN CHILDREN SCHOOL</h3>
+        <p>शिक्षा, संस्कार और सर्वांगीण विकास के उद्देश्य के साथ आगे बढ़ता विद्यालय।</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div>
+        <h3>More</h3>
+        <a href="#video">School Video</a>
+        <a href="#contact">Contact</a>
+        <a href="https://script.google.com/macros/s/AKfycbw7fk1alrWTwZOc6-6Jx-2ZVYu4HhLVTivfL6qeojTCEI9_8kFPRG5rsWsg1zsv4zUK/exec" target="_blank" rel="noopener">Management Login</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year"></span> SHANTI NIKETAN CHILDREN SCHOOL. All Rights Reserved.
+    </div>
+  </div>
 </footer>
 
 <script>
-function toggleMenu() {
- document.getElementById('nav').classList.toggle('open');
-}
-function closeMenu() {
- document.getElementById('nav').classList.remove('open');
-}
+const menuBtn = document.getElementById('menuBtn');
+const mainNav = document.getElementById('mainNav');
+
+menuBtn.addEventListener('click', function(){
+  mainNav.classList.toggle('open');
+  menuBtn.textContent = mainNav.classList.contains('open') ? '✕' : '☰';
+});
+
+document.querySelectorAll('#mainNav a').forEach(function(link){
+  link.addEventListener('click', function(){
+    mainNav.classList.remove('open');
+    menuBtn.textContent = '☰';
+  });
+});
+
 document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
